@@ -1,0 +1,407 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243247;
+    background: #f3f6fa;
+}
+
+
+.header {
+    background-color: #1c3f68;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    position: absolute;
+    left: 30px;
+}
+
+.header h2 {
+    color: white;
+    font-size: 24px;
+    font-weight: normal;
+    margin: 0;
+}
+
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    background: #ffffff;
+}
+
+.navigation a {
+    color: #173b67;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.navigation a:hover,
+.navigation a:focus {
+    background: #dce9f8;
+    outline: 2px solid #173b67;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 28px auto;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+input[type="search"] {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #9aa9ba;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d5deea;
+}
+
+th {
+    background: #e4edf8;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #173b67;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 94%;
+    }
+}* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #243247;
+    background: #f3f6fa;
+}
+
+.header {
+    background: #173b67;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.header p {
+    margin-bottom: 0;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    background: #ffffff;
+}
+
+.navigation a {
+    color: #173b67;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.navigation a:hover,
+.navigation a:focus {
+    background: #dce9f8;
+    outline: 2px solid #173b67;
+}
+
+.container {
+    width: min(1100px, 92%);
+    margin: 28px auto;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+input[type="search"] {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px 0 16px;
+    border: 1px solid #9aa9ba;
+    border-radius: 5px;
+    font: inherit;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #d5deea;
+}
+
+th {
+    background: #e4edf8;
+}
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #173b67;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+
+/* Book registration form */
+.book-form {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000012;
+    max-width: 750px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #9aa9ba;
+    border-radius: 5px;
+    font: inherit;
+    background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+input[type="search"]:focus {
+    outline: 2px solid #2869ad;
+    outline-offset: 2px;
+}
+
+.book-form button {
+    background: #173b67;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.book-form button:hover {
+    background: #24558d;
+}
+
+#form-message {
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .book-form {
+        padding: 16px;
+    }
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+/* Improve form spacing */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* Clear input appearance */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
+
+/* Accessible status messages */
+[role="status"]:not(:empty) {
+    margin-top: 12px;
+    padding: 10px;
+    border-left: 4px solid #2563eb;
+    background-color: #eff6ff;
+}
+
+/* Responsive tables */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 12px;
+    padding: 10px 15px;
+    background: #1e40af;
+    color: white;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+.return-button {
+    background: #173b67;
+    color: white;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.return-button:hover,
+.return-button:focus {
+    background: #24568e;
+    outline: 2px solid #173b67;
+    outline-offset: 2px;
+}
