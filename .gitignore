@@ -1,0 +1,15 @@
+
+# Private database configuration
+config/db.php
+
+# Environment secrets
+.env
+.env.*
+# Temporary and testing files
+*.log
+test-db.php
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
